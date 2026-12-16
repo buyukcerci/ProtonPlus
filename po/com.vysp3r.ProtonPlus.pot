@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.vysp3r.ProtonPlus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 15:35-0500\n"
+"POT-Creation-Date: 2026-12-16 18:33+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "ProtonPlus"
 msgstr ""
 
-#: data/com.vysp3r.ProtonPlus.desktop.in:5 src/widgets/application.vala:269
+#: data/com.vysp3r.ProtonPlus.desktop.in:5 src/widgets/application.vala:308
 msgid "A modern compatibility tools manager"
 msgstr ""
 
@@ -4347,11 +4347,11 @@ msgstr ""
 msgid "Download recovery time limit reached. Retry to continue."
 msgstr ""
 
-#: src/widgets/application.vala:275
+#: src/widgets/application.vala:314
 msgid "translator-credits"
 msgstr ""
 
-#: src/widgets/application.vala:276
+#: src/widgets/application.vala:315
 msgid "Special thanks to"
 msgstr ""
 
@@ -5002,7 +5002,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: src/widgets/games/games-mass-edit-view.vala:44
-#: src/widgets/games/games-page.vala:650
+#: src/widgets/games/games-page.vala:663
 #, c-format
 msgid "%u game selected"
 msgid_plural "%u games selected"
@@ -5276,12 +5276,14 @@ msgstr ""
 msgid "No games are available for this launcher."
 msgstr ""
 
-#: src/widgets/games/games-page.vala:653
+#: src/widgets/games/games-page.vala:670
 #, c-format
 msgid "%s · %u hidden by search or filters"
-msgstr ""
+msgid_plural "%s · %u hidden by search or filters"
+msgstr[0] ""
+msgstr[1] ""
 
-#: src/widgets/games/games-page.vala:712
+#: src/widgets/games/games-page.vala:722
 msgid "Could Not Open the Runner Editor"
 msgstr ""
 
